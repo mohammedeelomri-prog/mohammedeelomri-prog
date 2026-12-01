@@ -1,130 +1,117 @@
-<h1 align="center">Mohammed Elomri</h1>
-<p align="center">
-  <strong>Software Engineering Student · Full Stack Developer · DevOps & Cloud</strong><br>
-  Final-year engineering student (IRISI) at FST Marrakech, Morocco<br>
-  <strong>Open to a Final-Year Internship (PFE)</strong>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/mohammedeelomri-prog"><img src="https://img.shields.io/badge/GitHub-mohammedeelomri--prog-181717?logo=github&logoColor=white" alt="GitHub profile"></a>
-  <img src="https://img.shields.io/badge/Location-Marrakech%2C%20Morocco-0A66C2?logo=googlemaps&logoColor=white" alt="Marrakech, Morocco">
-  <img src="https://img.shields.io/badge/Looking%20for-PFE%20Internship-16A085" alt="Looking for a final-year internship">
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=170&section=header&text=Mohammed%20Elomri&fontSize=46&fontColor=E6EDF3&fontAlignY=42&desc=Software%20Engineer%20%C2%B7%20Java%20%26%20Spring%20Boot%20%C2%B7%20Full%20Stack%20%C2%B7%20DevOps&descSize=16&descColor=58A6FF&descAlignY=66" alt="Mohammed Elomri - Software Engineer" width="100%" />
 
-## About Me
+**Final-year engineering student seeking an end-of-studies internship (PFE)**
 
-I am a fifth-year engineering student specializing in **Computer Networks and Information Systems (IRISI)** at the Faculty of Sciences and Techniques of Marrakech. I build full-stack applications and work across backend engineering, software architecture, and DevOps.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-21262D?style=flat-square&logo=linkedin&logoColor=58A6FF)](https://www.linkedin.com/in/YOUR_LINKEDIN/)
+[![Email](https://img.shields.io/badge/Email-21262D?style=flat-square&logo=gmail&logoColor=58A6FF)](mailto:YOUR_EMAIL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-21262D?style=flat-square&logo=googlechrome&logoColor=58A6FF)](https://YOUR_PORTFOLIO_URL)
 
-I am currently looking for a **final-year internship (PFE)** where I can contribute to a software engineering team and deepen my experience building reliable, maintainable applications.
+</div>
 
-## Tech Stack
+---
 
-**Backend**  
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?logo=springsecurity&logoColor=white)
-![Spring Batch](https://img.shields.io/badge/Spring%20Batch-6DB33F?logo=spring&logoColor=white)
-![Spring AOP](https://img.shields.io/badge/Spring%20AOP-6DB33F?logo=spring&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?logo=hibernate&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20APIs-005571?logo=fastapi&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
+## 👋 About Me
 
-**Frontend**  
-![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=222222)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=white)
+I'm a 5th-year engineering student specializing in **Networks, Computer Systems & Information Systems (IRISI)** at the **Faculty of Sciences and Techniques of Marrakech (FSTG), Morocco**.
 
-**DevOps & Cloud**  
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/GitLab%20CI%2FCD-FC6D26?logo=gitlab&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=222222)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+I build **secure, scalable web platforms** with Java/Spring Boot and modern frontends, and I care about clean architecture, CI/CD automation and production-ready deployments.
 
-**Databases**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
+- 🎯 **Looking for:** a PFE internship in **Full Stack**, **Java Backend** or **DevOps / Cloud** engineering
+- 🏗️ **Focus:** microservices, Domain-Driven Design, secure APIs, containerized delivery
+- 🤖 **Exploring:** applied AI, from machine learning to LLM and RAG-based applications
 
-**Architecture, Security & Delivery**  
-![Microservices](https://img.shields.io/badge/Microservices-34495E)
-![DDD](https://img.shields.io/badge/Domain--Driven%20Design-34495E)
-![UML](https://img.shields.io/badge/UML-6C3483)
-![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white)
-![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?logo=keycloak&logoColor=white)
-![Agile](https://img.shields.io/badge/Agile-0052CC?logo=jira&logoColor=white)
-![Scrum](https://img.shields.io/badge/Scrum-0052CC)
-![Jira](https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=white)
+---
 
-**AI — project experience and foundational knowledge**  
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-102230)
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-102230)
-![CNN · RNN · LSTM](https://img.shields.io/badge/CNN%20%2F%20RNN%20%2F%20LSTM-102230)
-![LLM](https://img.shields.io/badge/LLM-412991?logo=googlegemini&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-412991)
+## 🛠️ Tech Stack
 
-<!-- Keep only technologies you can discuss confidently and have used in coursework or projects. -->
+| | |
+|:--|:--|
+| **Backend** | ![Java](https://img.shields.io/badge/Java-21262D?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-21262D?style=flat-square&logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-21262D?style=flat-square&logo=springsecurity&logoColor=white) ![Spring Batch](https://img.shields.io/badge/Spring_Batch-21262D?style=flat-square&logo=spring&logoColor=white) ![Spring AOP](https://img.shields.io/badge/Spring_AOP-21262D?style=flat-square&logo=spring&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-21262D?style=flat-square&logo=hibernate&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-21262D?style=flat-square&logo=postman&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-21262D?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-21262D?style=flat-square&logo=laravel&logoColor=white) |
+| **Frontend** | ![Angular](https://img.shields.io/badge/Angular-21262D?style=flat-square&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/React-21262D?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-21262D?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-21262D?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-21262D?style=flat-square&logo=javascript&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-21262D?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-21262D?style=flat-square&logo=css3&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-21262D?style=flat-square&logo=tailwindcss&logoColor=white) |
+| **DevOps & Cloud** | ![Docker](https://img.shields.io/badge/Docker-21262D?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-21262D?style=flat-square&logo=kubernetes&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-21262D?style=flat-square&logo=jenkins&logoColor=white) ![GitLab CI/CD](https://img.shields.io/badge/GitLab_CI%2FCD-21262D?style=flat-square&logo=gitlab&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-21262D?style=flat-square&logo=amazonaws&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-21262D?style=flat-square&logo=linux&logoColor=white) ![Git](https://img.shields.io/badge/Git-21262D?style=flat-square&logo=git&logoColor=white) |
+| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-21262D?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-21262D?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-21262D?style=flat-square&logo=mongodb&logoColor=white) |
+| **Architecture & Security** | ![Microservices](https://img.shields.io/badge/Microservices-21262D?style=flat-square) ![DDD](https://img.shields.io/badge/Domain--Driven_Design-21262D?style=flat-square) ![UML](https://img.shields.io/badge/UML-21262D?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-21262D?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Keycloak](https://img.shields.io/badge/Keycloak-21262D?style=flat-square&logo=keycloak&logoColor=white) |
+| **Methodologies** | ![Agile](https://img.shields.io/badge/Agile-21262D?style=flat-square) ![Scrum](https://img.shields.io/badge/Scrum-21262D?style=flat-square) ![Jira](https://img.shields.io/badge/Jira-21262D?style=flat-square&logo=jira&logoColor=white) |
+| **Artificial Intelligence** | ![Machine Learning](https://img.shields.io/badge/Machine_Learning-21262D?style=flat-square) ![Deep Learning](https://img.shields.io/badge/Deep_Learning-CNN_·_RNN_·_LSTM-21262D?style=flat-square) ![LLM](https://img.shields.io/badge/LLM_·_RAG-Projects-21262D?style=flat-square) |
 
-## Featured Projects
+---
 
-### Banking Management System
-A banking application for managing bank account identifiers (RIBs), built with **Spring Boot, Spring Security, React, Spring Batch, and PostgreSQL**.
+## 🚀 Featured Projects
 
-### UM6P Room Reservation
-A room-booking platform combining **Spring Boot, React, JWT authentication, Docker, and Stripe payments**.
+### 🏦 Banking Management System
+Application for managing bank account identifiers (RIB), with secured access and automated batch processing of bulk operations.
+**Stack:** `Spring Boot` · `Spring Security` · `Spring Batch` · `React` · `PostgreSQL`
+<!-- 🔗 [Repository](https://github.com/YOUR_USERNAME/REPO_NAME) -->
 
-### Morocco Memory
-A digital platform focused on showcasing Moroccan heritage, using **Spring Boot, React, a microservices architecture, and DevOps practices**.
+### 🏢 UM6P Room Reservation
+Room booking platform with JWT-based authentication, online payment integration and a containerized deployment.
+**Stack:** `Spring Boot` · `React` · `JWT` · `Docker` · `Stripe`
+<!-- 🔗 [Repository](https://github.com/YOUR_USERNAME/REPO_NAME) -->
 
-### AI-based Agricultural Insurance
-An intelligent agricultural insurance concept using **satellite data and AI** to support risk assessment.
+### 🕌 Morocco Memory
+Digital platform dedicated to preserving and showcasing Moroccan cultural heritage, built on a microservices architecture with a DevOps workflow.
+**Stack:** `Spring Boot` · `React` · `Microservices` · `DevOps`
+<!-- 🔗 [Repository](https://github.com/YOUR_USERNAME/REPO_NAME) -->
 
-### LegalTech Platform
-A legal application exploring **LLM and RAG** capabilities, with **Gemini, Spring Boot, React, and Keycloak**.
+### 🌾 AI-based Agricultural Insurance
+Intelligent agricultural insurance solution leveraging satellite data and artificial intelligence to support risk assessment.
+**Stack:** `Satellite Data` · `Machine Learning` · `AI`
+<!-- 🔗 [Repository](https://github.com/YOUR_USERNAME/REPO_NAME) -->
 
-### AGMA Blacklist Platform
-A compliance platform for importing and reviewing watchlists, with deterministic local matching, audit history, and report generation. The local project uses **Java / Spring Boot, Angular, PostgreSQL, Docker, and Gemini-assisted configuration**.
+### ⚖️ LegalTech Platform
+Legal assistant application combining an LLM with Retrieval-Augmented Generation (RAG) over legal content, with centralized identity management.
+**Stack:** `Spring Boot` · `React` · `Gemini` · `LLM` · `RAG` · `Keycloak`
+<!-- 🔗 [Repository](https://github.com/YOUR_USERNAME/REPO_NAME) -->
 
-### Internal Communication Portal
-A role-based company portal with public communications and protected administration spaces, built with **Spring Boot, React, PostgreSQL, Keycloak, and Docker Compose**.
+---
 
-<!-- Add repository links after confirming each project is publicly available at that URL. -->
+## 📊 GitHub Statistics
 
-## GitHub Statistics
+<div align="center">
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mohammedeelomri-prog&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub account statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedeelomri-prog&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages">
-</p>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&count_private=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8" alt="Top languages" />
 
-## GitHub Streak
+</div>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=mohammedeelomri-prog&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak">
-</p>
+## 🔥 Contribution Streak
 
-## Contribution Activity
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohammedeelomri-prog&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph">
-</p>
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=dark&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="GitHub streak" />
 
-## Education
+</div>
 
-**Engineering Degree, Computer Networks and Information Systems (IRISI)**  
-Faculty of Sciences and Techniques of Marrakech (FSTG) · Marrakech, Morocco  
-Fifth year
+## 📈 Contribution Graph
 
-## Contact
+<div align="center">
 
-- **GitHub:** [mohammedeelomri-prog](https://github.com/mohammedeelomri-prog)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0D1117&color=8B949E&line=58A6FF&point=E6EDF3&area=true&area_color=58A6FF&hide_border=true" alt="Contribution graph" width="100%" />
 
-<!-- Add LinkedIn, a professional email address, and a portfolio link here when available. -->
+</div>
+
+---
+
+## 🎓 Education
+
+**Engineering Degree: IRISI** (Networks, Computer Systems & Information Systems)
+Faculty of Sciences and Techniques of Marrakech (FSTG), Morocco · 5th year
+<!-- Add: expected graduation year, relevant coursework, honors -->
+
+---
+
+## 📫 Let's Connect
+
+I'm actively looking for a **final-year internship (PFE)** and open to discussing Full Stack, Java Backend and DevOps opportunities.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-21262D?style=for-the-badge&logo=linkedin&logoColor=58A6FF)](https://www.linkedin.com/in/YOUR_LINKEDIN/)
+[![Email](https://img.shields.io/badge/Email-21262D?style=for-the-badge&logo=gmail&logoColor=58A6FF)](mailto:YOUR_EMAIL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-21262D?style=for-the-badge&logo=googlechrome&logoColor=58A6FF)](https://YOUR_PORTFOLIO_URL)
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=60&section=footer" width="100%" alt="" />
+
+</div>
